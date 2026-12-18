@@ -1,0 +1,42 @@
+NIGHTFURY · 极夜狂飙
+Copyright (c) 2026 Ziang-Chen and the respective rights holders
+
+自 2026-12-17 版起，权利人对其有权许可且此前未开放授权的新增原创代码、
+美术和车辆设计保留权利。允许通过官方站点加载并游玩。除非另有许可，权利人
+未授权将这些新增内容提取后再分发、另行部署或用于其他产品。法律赋予的权利
+不受影响。此前按 MIT 发布的代码仍按下文原许可使用。第三方素材和库各自适用
+其原许可，见 THIRD_PARTY_NOTICES.md。单独提供的录音不属于代码许可。
+
+Starting with the 2026-12-17 edition, all rights are reserved in new original
+code, artwork and vehicle designs to the extent owned and not already
+licensed. You may load and play the game on its official site. No additional
+permission to extract and redistribute those additions, host a mirror or
+incorporate them in another product is granted here. Statutory rights are
+unaffected. Previously MIT-licensed portions remain available under the
+unchanged grant below. Third-party works retain their separate licenses,
+listed in THIRD_PARTY_NOTICES.md. Recordings are outside the code license.
+
+Previously MIT-licensed portions
+--------------------------------
+
+MIT License
+
+Copyright (c) 2026 Ziang-Chen and NIGHTFURY contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
